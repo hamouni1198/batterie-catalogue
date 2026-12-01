@@ -386,8 +386,10 @@ export const vehicles = [
       { id: 'so_msb_ms1212', brand: 'MSB', model: 'MS 12-12', ah: 12, v: 12, cca: 0, dim: '151 × 98 × 95 mm', price: 320, fits: 'Kit solaire, onduleur (décharge lente)', photo: '/batteries/msb_ms1212.webp' },
       { id: 'so_msb_12v9', brand: 'MSB', model: 'MS 12-9', ah: 9, v: 12, cca: 0, dim: '151 × 65 × 94 mm', price: 200, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_ms129.webp' },
       { id: 'so_msb_12v7', brand: 'MSB', model: 'MSL 12-7.2', ah: 7.2, v: 12, cca: 0, dim: '151 × 65 × 94 mm', price: 180, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_msl1272.webp' },
+      { id: 'so_msb_lp12_3p5', brand: 'MSB', model: 'LP12-3.5', ah: 3.5, v: 12, cca: 0, dim: '134 × 67 × 60 mm', price: 250, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_lp12_3p5.webp' },
       { id: 'so_msb_ms1223', brand: 'MSB', model: 'MS 12-2.3', ah: 2.3, v: 12, cca: 0, dim: '', price: 150, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_ms1223.webp' },
       { id: 'so_msb_6v4', brand: 'MSB', model: 'MS 6-4.5', ah: 4.5, v: 6, cca: 0, dim: '70 × 47 × 101 mm', price: 80, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_ms645.webp' },
+      { id: 'so_msb_lp6_3p2', brand: 'MSB', model: 'LP6-3.2', ah: 3.2, v: 6, cca: 0, dim: '134 × 34 × 64 mm', price: 150, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_lp6_3p2.webp' },
       { id: 'so_msb_lp6_1p3', brand: 'MSB', model: 'LP6-1.3', ah: 1.3, v: 6, cca: 0, dim: '', price: 150, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_lp6_1p3.webp' },
       // SP (Superation) — série SB grande capacité, étanches AGM/GEL.
       { id: 'so_sp_sb150', brand: 'SP', model: 'SB150-12(GEL)', ah: 150, v: 12, cca: 0, dim: '', price: 2300, fits: 'Kit solaire, onduleur (décharge lente)', photo: '/batteries/sp_sb150_12.webp' },
