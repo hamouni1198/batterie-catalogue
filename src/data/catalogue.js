@@ -388,7 +388,7 @@ export const vehicles = [
       { id: 'so_msb_12v7', brand: 'MSB', model: 'MSL 12-7.2', ah: 7.2, v: 12, cca: 0, dim: '151 × 65 × 94 mm', price: 180, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_msl1272.webp' },
       { id: 'so_msb_ms1223', brand: 'MSB', model: 'MS 12-2.3', ah: 2.3, v: 12, cca: 0, dim: '', price: 150, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_ms1223.webp' },
       { id: 'so_msb_6v4', brand: 'MSB', model: 'MS 6-4.5', ah: 4.5, v: 6, cca: 0, dim: '70 × 47 × 101 mm', price: 80, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_ms645.webp' },
-      { id: 'so_msb_lp6_1p3', brand: 'MSB', model: 'LP6-1.3', ah: 1.3, v: 6, cca: 0, dim: '', price: null, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_lp6_1p3.webp' },
+      { id: 'so_msb_lp6_1p3', brand: 'MSB', model: 'LP6-1.3', ah: 1.3, v: 6, cca: 0, dim: '', price: 150, fits: 'Onduleur, alarme, backup', photo: '/batteries/msb_lp6_1p3.webp' },
       // SP (Superation) — série SB grande capacité, étanches AGM/GEL.
       { id: 'so_sp_sb150', brand: 'SP', model: 'SB150-12(GEL)', ah: 150, v: 12, cca: 0, dim: '', price: 2300, fits: 'Kit solaire, onduleur (décharge lente)', photo: '/batteries/sp_sb150_12.webp' },
       { id: 'so_sp_sb100', brand: 'SP', model: 'SB100-12(GEL)', ah: 100, v: 12, cca: 0, dim: '', price: 1900, fits: 'Kit solaire, onduleur (décharge lente)', photo: '/batteries/sp_sb100_12.webp' },
@@ -470,8 +470,8 @@ export const vehicles = [
       { id: 'in_l_6v45', brand: 'LONG', model: 'WP4.5-6 6V', ah: 4.5, v: 6, cca: 0, dim: '70 × 47 × 101 mm', price: 80, fits: 'Onduleur industriel, alarme, backup', photo: '/batteries/long_wp456.webp' },
       { id: 'in_l_6v3', brand: 'LONG', model: 'WP3-6 6V', ah: 3, v: 6, cca: 0, dim: '134 × 34 × 64 mm', price: 200, fits: 'Onduleur industriel, alarme, backup', photo: '/batteries/long_wp36.webp' },
       // MSB — traction (boîtier vert). Prix à définir.
-      { id: 'in_msb_evf38', brand: 'MSB', model: 'LDC12-38 (6-EVF-38)', ah: 38, v: 12, cca: 0, dim: '', price: null, fits: 'Traction — voiturette, nacelle, chariot électrique', photo: '/batteries/msb_evf38.webp' },
-      { id: 'in_msb_ev45', brand: 'MSB', model: 'LDC12024 (6-EV-45)', ah: 54, v: 12, cca: 0, dim: '', price: null, fits: 'Traction — voiturette, nacelle, chariot électrique', photo: '/batteries/msb_ev45.webp' },
+      { id: 'in_msb_evf38', brand: 'MSB', model: 'LDC12-38 (6-EVF-38)', ah: 38, v: 12, cca: 0, dim: '', price: 750, fits: 'Traction — voiturette, nacelle, chariot électrique', photo: '/batteries/msb_evf38.webp' },
+      { id: 'in_msb_ev45', brand: 'MSB', model: 'LDC12024 (6-EV-45)', ah: 54, v: 12, cca: 0, dim: '', price: 800, fits: 'Traction — voiturette, nacelle, chariot électrique', photo: '/batteries/msb_ev45.webp' },
       // SP (Superation) — traction lourde EV et série SB petite capacité.
       { id: 'in_sp_sb12', brand: 'SP', model: 'SB12-12', ah: 12, v: 12, cca: 0, dim: '151 × 98 × 95 mm', price: 280, fits: 'Onduleur industriel, levage, backup', photo: '/batteries/sp_sb12_12.webp' },
       { id: 'in_sp_sb9', brand: 'SP', model: 'SB9-12', ah: 9, v: 12, cca: 0, dim: '151 × 65 × 94 mm', price: 220, fits: 'Onduleur industriel, levage, backup', photo: '/batteries/sp_sb9_12.webp' },
